@@ -1,4 +1,11 @@
-# Lecture 1
+# Stanford – Quantum Mechanics (The Theoretical Minimum)
+
+> **강의 재생목록:** [Stanford – Quantum Mechanics (The Theoretical Minimum) - YouTube](https://www.youtube.com/watch?v=iJfw6lDlTuA&list=PL701CD168D02FF56F)  
+> **강사:** 레너드 서스킨드 (Leonard Susskind), 스탠퍼드 대학교 (Stanford University)
+
+---
+
+## Lecture 1
 
 이 강의는 스탠퍼드 대학교(Stanford University)의 **레너드 서스킨드(Leonard Susskind)** 교수가 진행하는 양자역학(Quantum Mechanics) 첫 번째 강의입니다. 고전역학의 직관적 세계관에서 벗어나, 추상적 수학(복소 벡터 공간)과 **스핀/큐비트(Qubit) 실험**을 통해 양자역학의 새로운 논리를 어떻게 받아들여야 하는지 설명하고 있습니다.
 
