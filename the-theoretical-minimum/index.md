@@ -50,7 +50,7 @@
 
 ---
 
-# Lecture 2
+## Lecture 2
 
 스탠퍼드 대학교(Stanford University)의 레너드 서스킨드(Leonard Susskind) 교수의 양자역학 강의(단일 큐비트/스핀) 내용입니다. 이 강의는 **양자역학의 측정, 고전 논리와 다른 양자 논리, 그리고 양자 상태를 기술하는 복소 벡터 공간의 수학적 기초**를 다룹니다.
 
@@ -111,7 +111,7 @@
 
 ---
 
-# Lecture 3
+## Lecture 3
 
 이 강의는 스탠퍼드 대학교(Leonard Susskind 교수)의 양자역학 강의 중 선형대수학의 기초, 에르미트(Hermitian) 연산자, 양자역학의 4가지 기본 공리, 그리고 파울리 스핀 행렬(Pauli Matrices)을 다루고 있습니다.
 
@@ -171,7 +171,7 @@ $$\sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}, \quad \sigma_x = \be
 
 ---
 
-# Lecture 4
+## Lecture 4
 
 스탠퍼드 대학교(레너드 서스킨드 교수)의 양자역학 강의 내용으로, 지난 시간의 **양자역학 기본 원리 4가지를 복습**한 뒤 **시간에 따른 양자 상태의 변화(슈뢰딩거 방정식)**, **기댓값과 교환자**, 그리고 **고전역학과의 연결 및 에너지 보존**을 다루고 있습니다.
 
@@ -236,7 +236,7 @@ $$[L, H] \longleftrightarrow i\hbar \{L, H\}$$
 
 $$\frac{d}{dt}\langle H \rangle = 0$$
 
-# Lecture 5
+## Lecture 5
 
 이 강의는 **불확정성의 개념(동시 측정 가능성과 교환자)**, **시간 의존/시간 독립 슈뢰딩거 방정식과 그 일반해**, **교환자와 푸아송 괄호의 대응**, 그리고 **자기장 속 단일 스핀의 세차 운동**을 다룹니다.
 
@@ -292,7 +292,7 @@ $$\frac{d}{dt}\langle \sigma_x \rangle = -\omega \langle \sigma_y \rangle, \quad
 
 ---
 
-# Lecture 6
+## Lecture 6
 
 이 강의는 지난 시간의 **광자 방출과 중첩 상태의 해석**을 정리한 뒤, **두 양자 시스템을 결합하는 텐서곱(Tensor Product)**, **곱 상태(Product State)와 얽힘 상태(Entangled State)**, 그리고 **싱글렛 상태(Singlet State)와 양자 상관관계**를 다룹니다.
 
@@ -343,7 +343,7 @@ $$\langle \sigma_z \tau_z \rangle = -1, \quad \langle \sigma_x \tau_x \rangle = 
 
 ---
 
-# Lecture 7
+## Lecture 7
 
 이 강의는 **파동함수의 일반적 정의**, **복합 시스템에서의 상관관계**, 얽힘을 정량화하는 도구인 **밀도 행렬(Density Matrix)**, 그리고 **측정과 얽힘의 관계 및 국소성(Locality)**을 다룹니다.
 
@@ -393,7 +393,7 @@ $$\left(\alpha_u \vert u \rangle + \alpha_d \vert d \rangle\right)\vert 0 \rangl
 
 ---
 
-# Lecture 8
+## Lecture 8
 
 이 강의는 **국소성(Locality)의 수학적 증명**과 **고전 컴퓨터 시뮬레이션의 한계**를 재확인한 뒤, 이산적인 스핀 시스템을 넘어 **1차원 직선 위를 움직이는 연속적인 입자의 양자역학**, **디랙 델타 함수**, 그리고 **위치·운동량 연산자와 정준 교환 관계**로 나아갑니다.
 
@@ -446,7 +446,7 @@ $$[\hat{x}, \hat{p}] = i \quad \left(\text{단위 포함: } [\hat{x}, \hat{p}] =
 
 - **고전역학과의 연결:** 이는 고전역학의 푸아송 괄호 $\{x, p\} = 1$에 $i\hbar$를 곱한 것과 정확히 일치하며, 디랙(Dirac)이 양자역학을 정식화할 때 출발점으로 삼았던 관계입니다.
 
-# Lecture 9
+## Lecture 9
 
 이 강의는 **푸리에 변환(Fourier Transform)과 디랙 델타 함수의 관계**, **1차원 연속 시스템에서의 위치·운동량 고유상태 및 기저 변환**, 그리고 **자유 입자에 대한 단순 해밀토니안과 슈뢰딩거 방정식**을 다룹니다.
 
@@ -502,7 +502,7 @@ $$i\hbar \frac{\partial \psi}{\partial t} = -\frac{\hbar^2}{2m}\frac{\partial^2 
 
 ---
 
-# Lecture 10
+## Lecture 10
 
 이 강의는 **음의 에너지와 디랙의 바다(페르미온/보손)**에 대한 짧은 서론으로 시작한 뒤, **하이젠베르크 불확정성 원리의 수학적 증명**, 그리고 **슈뢰딩거 방정식으로부터 고전역학(에렌페스트 정리: 파속의 운동)을 유도하는 과정**을 다룹니다.
 
